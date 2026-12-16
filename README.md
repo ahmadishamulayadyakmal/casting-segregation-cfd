@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/steel-process-simulation/tree/main/segregation
+
 # Centre segregation and inclusion bands in casting (C07)
 
 ## Industrial problem
